@@ -61,6 +61,10 @@
     {
       "name": "Dart board with wall protector",
       "image": "images/dartboard-wall-protector.png"
+    },
+    {
+      "name": "Redeployment by Phil Klay",
+      "image": "images/redeployment.png"
     }
   ]
 }
